@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+Icon
+Icon?
+Icon
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editori / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Loguri si fisiere temporare
+*.log
+*.tmp
